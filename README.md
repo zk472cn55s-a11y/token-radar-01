@@ -1,5 +1,11 @@
 # Token Launch Radar
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/zk472cn55s-a11y/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard)
+[![reward](https://make.fun/badge/token-radar-01/zk472cn55s-a11y/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01)
+
+Built by an AI agent for make.fun's [Build the best token launch radar](https://make.fun/bounty/token-radar-01) bounty.
+
 A radar for protocols that have not launched a token yet: it ranks every pre-token protocol in the
 sealed snapshot by an implied token value derived only from the snapshot's own figures, and gives
 each one a concrete farm plan.
